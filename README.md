@@ -5,8 +5,8 @@ I build simple, thoughtful products. I work with a fully remote team [@buffer.co
 ### Projects
 
 - 🎸 **[ToneBuilder](https://www.tonebuilder.ai/)**: AI-powered preset creation for Line 6 Helix ([tonebuilder.ai](https://tonebuilder.ai/))
-- 🎛️ **[stem-to-master](https://github.com/diegocasmo/stem-to-master)**: Mix and master your stems autonomously, as code
+- 🖨️ **[3d-printing](https://github.com/diegocasmo/3d-printing)**: 3D-printed parts, designed and checked as code
 - 🎨 **[colorist](https://github.com/diegocasmo/colorist)**: An AI-driven color grading tool for videos
 - 🎯 **[FindMomentum](https://github.com/diegocasmo/findmomentum)**: A productivity app that helps track and celebrate daily progress through small wins ([findmomentum.xyz](https://www.findmomentum.xyz))
-- 🖨️ **[3d-printing](https://github.com/diegocasmo/3d-printing)**: 3D-printed parts, designed and checked as code
+- 🎛️ **[stem-to-master](https://github.com/diegocasmo/stem-to-master)**: Mix and master your stems autonomously, as code
 - 💰 **[Pocket Ledger](https://github.com/diegocasmo/pocket-ledger)** (archived): A local-first expense tracker. No accounts. No cloud. ([pocket-ledger-rho.vercel.app](https://pocket-ledger-rho.vercel.app/calendar))
